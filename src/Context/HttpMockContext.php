@@ -93,7 +93,7 @@ class HttpMockContext implements Context
     private function mockHttpClientNextResponse(
         string $httpClientName,
         int $responseStatusCode,
-        PyStringNode $params = null
+        ?PyStringNode $params = null
     ): void {
         $httpClient = $this->getHttpClient($httpClientName);
         $body = $params instanceof PyStringNode ? trim($params->getRaw()) : '';
